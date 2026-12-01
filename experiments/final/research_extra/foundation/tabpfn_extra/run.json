@@ -1,0 +1,33 @@
+{
+  "model": {
+    "package": "tabpfn",
+    "file": "tabpfn-v2-classifier.ckpt",
+    "sha": "f65a35685aeef42e31b796d9bfa34e68d6fc780bc98e7bff7763802964cf435f",
+    "source": "https://huggingface.co/Prior-Labs/TabPFN-v2-clf/blob/275f19d2add9c2c0de38f9ebaded3856599fa2e7/tabpfn-v2-classifier.ckpt"
+  },
+  "settings": {
+    "n_estimators": 8,
+    "device": "cuda",
+    "random_state": 42,
+    "model_path": "tabpfn-v2-classifier.ckpt"
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch": "2.10.0+cu128",
+  "version": "10.3.0",
+  "scikit_learn": "1.6.1",
+  "dependencies": {
+    "numpy": "2.2.4",
+    "scipy": "1.15.2",
+    "pandas": "2.2.3"
+  },
+  "code_sha": "7f924ef18203387d3f4dff26737f1df211d94327d5c4bb506f01db8299910f51",
+  "input_sha": "bed2af973b65e866cd7edfa582df5203623f85c180c0489fcdf9284d4ea78444",
+  "preprocess": "unscaled numeric features passed to the package's default internal preprocessing"
+}

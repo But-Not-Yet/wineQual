@@ -1,0 +1,25 @@
+{
+  "locked_utc": "2026-12-01T01:36:26.917071+00:00",
+  "scope": "Post hoc exploratory TabPFN scoring on the original course holdout. Primary course comparisons and inference family are unchanged.",
+  "scorer_sha256": "044f4e51845fa53f277bafdcf2e32782dceb2c1e7480dd2299f88ca208061ab5",
+  "holdout_id_sha256": "27368a18089d32de022c5652d06bdd67474ec46c9f9bc5f428158f7be3fab952",
+  "course_receipt_sha256": "3daefe3958a0a4652e3686d61799bc372ab2235c8ac0f06e3043e419ec3fddfe",
+  "gocs_receipt_sha256": "215f66590d57bc1228756c04220c1ce5ce577b766560061e6d6939b7359e4e9f",
+  "draws": 10000,
+  "seed": 54201,
+  "interval": "Pointwise 95% paired percentile bootstrap across wines",
+  "comparisons": [
+    [
+      "tabpfn_mean",
+      "mlp_expanded"
+    ],
+    [
+      "tabpfn_median",
+      "mlp_rounded"
+    ],
+    [
+      "tabpfn_median",
+      "gocs"
+    ]
+  ]
+}

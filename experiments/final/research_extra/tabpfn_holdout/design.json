@@ -1,0 +1,33 @@
+{
+  "frozen_utc": "2026-12-01T01:35:55.399940+00:00",
+  "stage": "Subsequent exploratory evaluation authorized after course, GOCS, and development benchmarks",
+  "hashes": {
+    "raw_source": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "development": "bed2af973b65e866cd7edfa582df5203623f85c180c0489fcdf9284d4ea78444",
+    "holdout_ids": "27368a18089d32de022c5652d06bdd67474ec46c9f9bc5f428158f7be3fab952",
+    "test_features": "ec604697cf9a2aa297b83a3e4f5efdb2baa0e5a267c1bdfb7307f482f242dfa5",
+    "feature_code": "115fb14d1f0df54931b6c827b664e4f7c6125b59cf60554c970e4dd67398bae3",
+    "inference_code": "3a80dcdf7e780af44f71fc5a8d3f25a770d3f8e309f3b826f6cafb0c00fb1987",
+    "checkpoint": "f65a35685aeef42e31b796d9bfa34e68d6fc780bc98e7bff7763802964cf435f"
+  },
+  "model": {
+    "package": "tabpfn 10.3.0",
+    "weight_source": "https://huggingface.co/Prior-Labs/TabPFN-v2-clf/blob/275f19d2add9c2c0de38f9ebaded3856599fa2e7/tabpfn-v2-classifier.ckpt",
+    "settings": {
+      "n_estimators": 8,
+      "random_state": 42,
+      "device": "cuda"
+    },
+    "training": "Fit on fixed 1,087 development samples and 11 unscaled numeric columns, built-in preprocessing, no tuning"
+  },
+  "scoring": {
+    "primary_exploratory": "Continuous MAE of TabPFN posterior mean vs course expanded MLP raw output",
+    "secondary": [
+      "Integer MAE of TabPFN lower posterior median vs rounded expanded MLP",
+      "Integer MAE of TabPFN lower posterior median vs original GOCS soft vote mode"
+    ],
+    "paired_difference_sign": "TabPFN minus comparator",
+    "paired_interval": "Per-wine paired percentile bootstrap, 10,000 replicates, random seed 54201, exploratory pointwise intervals"
+  },
+  "pretraining_provenance": "Published method uses synthetic pretraining. The official model file and revision alone do not establish whether this dataset figured in historical benchmark or checkpoint selection. No known use of the course holdout split."
+}

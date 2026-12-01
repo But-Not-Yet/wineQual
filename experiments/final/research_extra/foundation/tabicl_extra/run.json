@@ -1,0 +1,33 @@
+{
+  "model": {
+    "package": "tabicl",
+    "file": "tabicl-classifier-v2-20260212.ckpt",
+    "sha": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+    "source": "https://huggingface.co/jingang/TabICL/blob/4dcd344ece2c00be9e831fdd35bed57b5ad83e19/tabicl-classifier-v2-20260212.ckpt"
+  },
+  "settings": {
+    "n_estimators": 8,
+    "device": "cuda",
+    "random_state": 42,
+    "model_path": "tabicl-classifier-v2-20260212.ckpt",
+    "allow_auto_download": false
+  },
+  "seeds": [
+    43,
+    44,
+    45,
+    46
+  ],
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch": "2.10.0+cu128",
+  "version": "2.2.0",
+  "scikit_learn": "1.6.1",
+  "dependencies": {
+    "numpy": "2.2.4",
+    "scipy": "1.15.2",
+    "pandas": "2.2.3"
+  },
+  "code_sha": "7f924ef18203387d3f4dff26737f1df211d94327d5c4bb506f01db8299910f51",
+  "input_sha": "bed2af973b65e866cd7edfa582df5203623f85c180c0489fcdf9284d4ea78444",
+  "preprocess": "unscaled numeric features passed to the package's default internal preprocessing"
+}

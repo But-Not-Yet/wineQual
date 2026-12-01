@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-01T01:10:35.521200+00:00",
+  "p_star": 0.6,
+  "trees": 1001,
+  "classes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "seed": 42,
+  "rule": "soft mode, lowest grade on ties",
+  "preprocessing": "training-only standardization",
+  "selection": "fixed published specification; added after primary test",
+  "files": {
+    "wines.csv": "bed2af973b65e866cd7edfa582df5203623f85c180c0489fcdf9284d4ea78444",
+    "holdout_ids.csv": "27368a18089d32de022c5652d06bdd67474ec46c9f9bc5f428158f7be3fab952",
+    "score_receipt.json": "3daefe3958a0a4652e3686d61799bc372ab2235c8ac0f06e3043e419ec3fddfe",
+    "research_gocs.py": "c688c636728e36dfe706adc5f26ce7a51abcf4f163babd7036efea8651d36af5"
+  }
+}

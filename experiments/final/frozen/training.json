@@ -1,0 +1,28 @@
+{
+  "ridge": {
+    "settings": {
+      "alpha": 10.0
+    },
+    "inner_mae": 0.5173053207352009,
+    "convergence_warnings": 0
+  },
+  "lasso": {
+    "settings": {
+      "alpha": 0.0031622776601683794
+    },
+    "inner_mae": 0.5169447775059905,
+    "convergence_warnings": 0
+  },
+  "mlp_expanded": {
+    "settings": {
+      "alpha": 2.0,
+      "hidden_layer_sizes": [
+        64
+      ]
+    },
+    "inner_mae": 0.5026650166575486,
+    "convergence_warnings": 0
+  },
+  "mean": 5.636614535418583,
+  "median": 6
+}

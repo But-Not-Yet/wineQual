@@ -1,0 +1,21 @@
+{
+  "frozen_utc": "2026-12-01T01:03:01.060068+00:00",
+  "files": {
+    "final_run/development/design.json": "87156db7b62867f4a72e171396e547b63acf3c31d3bfdbbcb79be2346e5c77ac",
+    "final_run/development/wines.csv": "bed2af973b65e866cd7edfa582df5203623f85c180c0489fcdf9284d4ea78444",
+    "final_run/development/oof_predictions.csv": "d5099dabd27329bac1ed7ac84ab426c99b287f26656500d209d12cebc1b7bf40",
+    "final_run/development/fold_metrics.csv": "ed19818e659b622568810e0f7585d72ee36be3762315216915223871be0c56e4",
+    "final_run/frozen/training.json": "00532e9cd5649a99035cf7cf1915668c3cf911cd46c52b95a9dc2e6a0c56c755",
+    "final_run/frozen/holdout_ids.csv": "27368a18089d32de022c5652d06bdd67474ec46c9f9bc5f428158f7be3fab952",
+    "Mujing_protocol.tex": "2f6a713ae734d9922b4b149bbbdfb3885d9a7a338b9297e67390d9a95e1ee34d",
+    "final_run/frozen/ridge.joblib": "cf1330cb04b9010d65ce7f5b5c8b986a0a95b86d39adcef9f45120a6dc4af766",
+    "final_run/frozen/lasso.joblib": "ec91bb941a8f4917e5cb415bfb242c0af7dbf2af6f8b629d21a358f141582373",
+    "final_run/frozen/mlp_expanded.joblib": "78fc4275f0ebaa17eb2dbd8f8dacc01535a3118d5040922f0ccb313bb426dd47",
+    "final_run/code/develop.py": "70b7036b35bdac0b02ba9e566dc0f704a70c8b546904b5eebc25601416045274",
+    "final_run/code/evaluate.py": "7ec8d0c01391713016eb4524bbb8e696f79bb409cf583e5ae56079a1033a826e",
+    "final_run/code/paired_stats.py": "9162a2a840b1fc2d537671aef8c5ab624bbf0dc8fd05e9cdfbdc1a5b1ef67553"
+  },
+  "decision": "continuous MAE primary; two MLP-minus-linear contrasts",
+  "matched_seed42_and_25_fold_mae": true,
+  "synthetic_tests_passed": true
+}

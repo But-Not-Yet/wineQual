@@ -1,0 +1,37 @@
+{
+  "raw_sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+  "development_sha256": "bed2af973b65e866cd7edfa582df5203623f85c180c0489fcdf9284d4ea78444",
+  "holdout_id_sha256": "27368a18089d32de022c5652d06bdd67474ec46c9f9bc5f428158f7be3fab952",
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  },
+  "notebook_sha256": "f186391ed79fa2be07e8b4708b0fcd3988012f9cc01838d076aefd05bf5b839a",
+  "primary": "continuous MAE",
+  "secondary": "nearest integer MAE, ties to even, no clipping",
+  "contrasts": [
+    "mlp_expanded-ridge",
+    "mlp_expanded-lasso"
+  ],
+  "bootstrap": [
+    10000,
+    54201
+  ],
+  "sign_flips": [
+    100000,
+    54202
+  ],
+  "holm_alpha": 0.05,
+  "outer_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "inner_seed": 42,
+  "folds": 5
+}

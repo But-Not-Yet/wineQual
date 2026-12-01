@@ -1,0 +1,6 @@
+{
+  "source": "development/wines.csv",
+  "partition": "KFold(5, shuffle=True, random_state=seed), seeds 42 through 46",
+  "catboost": {"iterations": 500, "depth": 5, "learning_rate": 0.04, "l2_leaf_reg": 5, "random_seed": 42, "thread_count": 2, "losses": ["RMSE", "MAE"]},
+  "ordinal": {"link": "cumulative probit", "decision": "lower posterior median", "threshold_prior": "N(0, 4^2) penalty for each ordered cut", "linear_l2": 5, "gp_inducing": 96, "gp_lengthscale": "0.5 times median pairwise training distance", "gp_signal_sd": 1, "inducing_seed": 42, "gp_rank_projection": "DTC Nyström prior", "inference": "Laplace over weights conditional on joint MAP thresholds", "optimization": "bounded L-BFGS-B with analytic gradient"}
+}

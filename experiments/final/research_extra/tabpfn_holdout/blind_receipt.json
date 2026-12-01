@@ -1,0 +1,18 @@
+{
+  "completed_utc": "2026-12-01T01:36:17.337323+00:00",
+  "predictions_sha256": "92f0f33f97c8604acc09f336f73f0e1b8910dda49e2e843de311f3c33e9560eb",
+  "design_sha256": "440b75a002d923b6dd3f4221a8a25807505fe3a9c9cd44d2df2424e12a65aff0",
+  "software": {
+    "python": "3.13.3",
+    "torch": "2.10.0+cu128",
+    "tabpfn": "10.3.0",
+    "numpy": "2.2.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.2",
+    "skrub": "0.10.1",
+    "lightgbm": "4.7.0"
+  },
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "rows": 272
+}

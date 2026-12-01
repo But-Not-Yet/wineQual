@@ -1,0 +1,3 @@
+# Preserve byte-pinned inputs and historical receipts on every checkout.
+data/winequality-red.csv -text
+experiments/final/** -text
