@@ -64,7 +64,7 @@ def prepare(csv):
     data.insert(0, "wine_id", dev)
     data.to_csv(DEV / "wines.csv", index=False, lineterminator="\n")
     pd.DataFrame({"wine_id": test}).to_csv(FROZEN / "holdout_ids.csv", index=False, lineterminator="\n")
-    notebook = REPO / "baseline.ipynb"
+    notebook = REPO / "all_experiments.ipynb"
     save_json(DEV / "design.json", {
         "raw_sha256": CSV_HASH, "development_sha256": digest(DEV / "wines.csv"),
         "holdout_id_sha256": digest(FROZEN / "holdout_ids.csv"),

@@ -4,7 +4,7 @@ Predicting red wine quality from physicochemical measurements: regularized regre
 
 ## Run all experiments
 
-Open [all_experiments.ipynb](all_experiments.ipynb) in Jupyter and select **Run All**. The default `full` mode runs the original polynomial experiments, all 18 development model rows, the paired course tests, GOCS, both CUDA models and the split/coverage simulations. Use `MODE = "cpu"` in the first code cell for the 16 CPU development rows. Predictions and logs are written to a new `runs/` directory per execution. The original notebook is a source for the polynomial experiments.
+Open [all_experiments.ipynb](all_experiments.ipynb) in Jupyter and select **Run All**. The default `full` mode runs the original polynomial experiments, all 18 development model rows, the paired course tests, GOCS, both CUDA models and the split/coverage simulations. Use `MODE = "cpu"` in the first code cell for the 16 CPU development rows. Predictions and logs are written to a new `runs/` directory per execution. The notebook calls Python modules for each stage.
 
 Use a Python 3.13 CPU interpreter. Full mode requires working NVIDIA CUDA PyTorch with TabICL 2.2.0 and TabPFN 10.3.0. The setup cell checks both packages, installs missing CPU dependencies in a private environment, and downloads missing revision-pinned checkpoints. The config cell accepts `WINE_CPU_PYTHON`, `WINE_GPU_PYTHON`, `WINE_CHECKPOINT_DIR` and optional package directories `WINE_TABICL_PACKAGE_PATH` and `WINE_TABPFN_PACKAGE_PATH`. Set them as environment variables or in the optional per-user JSON file `~/.config/wineQual/runtime.json`.
 
@@ -19,11 +19,11 @@ python -m pip install -r experiments/final/requirements.txt
 OPENBLAS_NUM_THREADS=1 python experiments/final/verify.py
 ```
 
-[Reproduction commands and result files](experiments/final/README.md) cover the independent source release, exploratory models and optional GPU weights. The notebook and split-size simulations below record earlier development work.
+[Reproduction commands and result files](experiments/final/README.md) cover the independent source release, exploratory models and optional GPU weights. The following tables summarize the initial development experiments.
 
 ## Contents
 
-- `baseline.ipynb` — full pipeline: data loading, deduplication, train/test split, nested cross-validation for the training-mean reference, ridge, lasso, and a small MLP, plus the predicted-vs-actual figure. Sections 7–9 add exploratory extensions (second-degree polynomial expansion, extended MLP grid, fold-level paired comparison). Executed outputs are included; runs end to end.
+- `all_experiments.ipynb` — single entry point for the course comparison, exploratory models and appendix simulations, with saved result tables.
 - `data/winequality-red.csv` — UCI Wine Quality (red) dataset: 1,599 rows, 11 physicochemical inputs, one integer quality score.
 - `data/winequality.names` — dataset documentation.
 - `figures/baseline.png` — out-of-fold predicted vs actual quality for the best two models (primary CV seed).
@@ -43,7 +43,7 @@ Mean absolute error (MAE), mean across all 25 folds (SD across folds):
 
 The three tuned models were close on these folds. See the completed holdout evaluation above.
 
-## Notebook extensions (same development folds)
+## Model extensions (same development folds)
 
 | Extension | MAE (25-fold mean) | SD | Paired improvement vs baseline |
 |---|---|---|---|
@@ -51,7 +51,7 @@ The three tuned models were close on these folds. See the completed holdout eval
 | Poly-Lasso | 0.5125 | 0.0201 | +0.0044 (SE 0.0017) |
 | MLP, extended grid | 0.5121 | 0.0215 | +0.0087 (SE 0.0033) |
 
-Paired improvements are fold-level mean differences on the same 25 outer folds (baseline minus extension). They are small relative to the fold spread; the final paired intervals are reported in [contrasts.csv](experiments/final/course/contrasts.csv).
+Paired gains average the baseline-minus-extension differences on the same 25 outer folds. The table gives the naive fold SE (fold SD divided by five). Overlapping training folds limit its interpretation. The final paired holdout intervals are in [contrasts.csv](experiments/final/course/contrasts.csv).
 
 ## Evaluation-set size and interval coverage
 
@@ -67,14 +67,6 @@ The appendix stage of the Run All notebook regenerates both numerical studies an
 
 ```bash
 python validation/replay.py --output-dir runs/appendix-only
-```
-
-## Running
-
-```bash
-python3 -m venv .venv
-.venv/bin/pip install pandas scikit-learn matplotlib nbconvert ipykernel
-.venv/bin/python -m nbconvert --to notebook --execute baseline.ipynb --output baseline.ipynb
 ```
 
 ## Data
